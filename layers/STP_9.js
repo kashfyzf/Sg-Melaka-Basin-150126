@@ -1,0 +1,1 @@
+var json_STP_9 = {"type":"FeatureCollection","name":"STP_9","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"NO":1.0,"NAME":"IWK MELAKA","COORDINATE":"2.26843, 102.28348","LAT. (Y)":2.26843,"LONG. (X)":102.28348},"geometry":{"type":"Point","coordinates":[102.28348,2.26843]}}]}
